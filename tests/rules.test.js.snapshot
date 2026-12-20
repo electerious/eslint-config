@@ -1157,6 +1157,12 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/no-accidental-bitwise-operator": [
     2
   ],
+  "unicorn/no-adjacent-block-comments": [
+    2,
+    {
+      "ignore": []
+    }
+  ],
   "unicorn/no-anonymous-default-export": [
     2
   ],
@@ -1190,7 +1196,7 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/no-array-splice": [
     2
   ],
-  "unicorn/no-async-promise-finally": [
+  "unicorn/no-async-iterator-callback": [
     2
   ],
   "unicorn/no-await-expression-member": [
@@ -1206,7 +1212,10 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
     2
   ],
   "unicorn/no-break-in-nested-loop": [
-    2
+    2,
+    {
+      "checkContinue": false
+    }
   ],
   "unicorn/no-canvas-to-image": [
     2
@@ -1218,6 +1227,9 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
     2
   ],
   "unicorn/no-computed-property-existence-check": [
+    2
+  ],
+  "unicorn/no-conflicting-constraints": [
     2
   ],
   "unicorn/no-confusing-array-splice": [
@@ -1272,15 +1284,25 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
     2
   ],
   "unicorn/no-immediate-mutation": [
-    2
+    2,
+    {
+      "checkCollections": true,
+      "checkConditionals": false
+    }
   ],
   "unicorn/no-impossible-length-comparison": [
+    2
+  ],
+  "unicorn/no-incomplete-accessor-override": [
     2
   ],
   "unicorn/no-incorrect-query-selector": [
     2
   ],
   "unicorn/no-incorrect-template-string-interpolation": [
+    2
+  ],
+  "unicorn/no-ineffective-csp-directives": [
     2
   ],
   "unicorn/no-instanceof-builtins": [
@@ -1296,13 +1318,40 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
     2,
     {}
   ],
+  "unicorn/no-invalid-boolean-attribute-value": [
+    2
+  ],
   "unicorn/no-invalid-character-comparison": [
+    2
+  ],
+  "unicorn/no-invalid-dom-token": [
     2
   ],
   "unicorn/no-invalid-fetch-options": [
     2
   ],
+  "unicorn/no-invalid-integrity": [
+    2
+  ],
+  "unicorn/no-invalid-intl-options": [
+    2
+  ],
+  "unicorn/no-invalid-property-descriptor": [
+    2
+  ],
   "unicorn/no-invalid-remove-event-listener": [
+    2
+  ],
+  "unicorn/no-invalid-response-options": [
+    2
+  ],
+  "unicorn/no-invalid-style-set-property": [
+    2
+  ],
+  "unicorn/no-invalid-temporal-arithmetic": [
+    2
+  ],
+  "unicorn/no-invalid-url-protocol-comparison": [
     2
   ],
   "unicorn/no-invalid-well-known-symbol-methods": [
@@ -1314,6 +1363,9 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/no-late-event-control": [
     2
   ],
+  "unicorn/no-leading-empty-lines": [
+    2
+  ],
   "unicorn/no-lonely-if": [
     2
   ],
@@ -1321,6 +1373,9 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
     2
   ],
   "unicorn/no-magic-array-flat-depth": [
+    2
+  ],
+  "unicorn/no-magic-escape-sequences": [
     2
   ],
   "unicorn/no-mismatched-map-key": [
@@ -1387,6 +1442,9 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/no-optional-chaining-on-undeclared-variable": [
     2
   ],
+  "unicorn/no-prevent-default-in-passive-listener": [
+    2
+  ],
   "unicorn/no-redundant-comparison": [
     2
   ],
@@ -1450,6 +1508,12 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/no-unnecessary-nested-ternary": [
     2
   ],
+  "unicorn/no-unnecessary-parameters": [
+    2,
+    {
+      "minimumCallCount": 2
+    }
+  ],
   "unicorn/no-unnecessary-polyfills": [
     2,
     {}
@@ -1481,6 +1545,9 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/no-unsafe-buffer-conversion": [
     2
   ],
+  "unicorn/no-unsafe-json-serialization": [
+    2
+  ],
   "unicorn/no-unsafe-promise-all-settled-values": [
     2
   ],
@@ -1493,10 +1560,16 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/no-unsafe-string-replacement": [
     2
   ],
-  "unicorn/no-unused-array-method-return": [
+  "unicorn/no-unused-builtin-method-return": [
+    2
+  ],
+  "unicorn/no-unused-iterator-helper": [
     2
   ],
   "unicorn/no-unused-properties": [
+    2
+  ],
+  "unicorn/no-url-in-search-params": [
     2
   ],
   "unicorn/no-useless-boolean-cast": [
@@ -1550,8 +1623,14 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/no-useless-recursion": [
     2
   ],
-  "unicorn/no-useless-spread": [
+  "unicorn/no-useless-set-construction": [
     2
+  ],
+  "unicorn/no-useless-spread": [
+    2,
+    {
+      "checkConditionalPushSpreads": false
+    }
   ],
   "unicorn/no-useless-switch-case": [
     2
@@ -1565,6 +1644,9 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
       "checkArguments": true,
       "checkArrowFunctionBody": true
     }
+  ],
+  "unicorn/no-using-resource-escape": [
+    2
   ],
   "unicorn/no-xor-as-exponentiation": [
     2
@@ -1693,17 +1775,28 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/prefer-code-point": [
     2
   ],
+  "unicorn/prefer-combined-guards": [
+    2,
+    {
+      "checkCompoundConditions": false,
+      "checkMultiStatementBodies": false
+    }
+  ],
   "unicorn/prefer-continue": [
     2,
     {
-      "maximumStatements": 1
+      "maximumStatements": 1,
+      "checkShortBodies": false
     }
   ],
   "unicorn/prefer-date-now": [
     2
   ],
   "unicorn/prefer-default-parameters": [
-    2
+    2,
+    {
+      "checkFallbackExpressions": true
+    }
   ],
   "unicorn/prefer-direct-iteration": [
     2
@@ -1728,6 +1821,9 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
     2
   ],
   "unicorn/prefer-else-if": [
+    2
+  ],
+  "unicorn/prefer-escaped-irregular-whitespace": [
     2
   ],
   "unicorn/prefer-event-target": [
@@ -1793,7 +1889,13 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/prefer-iterator-to-array-at-end": [
     2
   ],
+  "unicorn/prefer-iterator-zip": [
+    2
+  ],
   "unicorn/prefer-keyboard-event-key": [
+    2
+  ],
+  "unicorn/prefer-literal-ascii": [
     2
   ],
   "unicorn/prefer-location-assign": [
@@ -1803,6 +1905,9 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
     2
   ],
   "unicorn/prefer-map-from-entries": [
+    2
+  ],
+  "unicorn/prefer-map-get": [
     2
   ],
   "unicorn/prefer-math-abs": [
@@ -1832,6 +1937,12 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   ],
   "unicorn/prefer-module": [
     2
+  ],
+  "unicorn/prefer-named-character-references": [
+    2,
+    {
+      "checkStrings": false
+    }
   ],
   "unicorn/prefer-native-coercion-functions": [
     2
@@ -1876,10 +1987,19 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/prefer-optional-catch-binding": [
     2
   ],
+  "unicorn/prefer-options-parameter": [
+    2,
+    {
+      "checkWithoutOptionsObject": false
+    }
+  ],
   "unicorn/prefer-path2d": [
     2
   ],
   "unicorn/prefer-private-class-fields": [
+    2
+  ],
+  "unicorn/prefer-promise-static-methods": [
     2
   ],
   "unicorn/prefer-promise-try": [
@@ -1907,6 +2027,9 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/prefer-reflect-apply": [
     2
   ],
+  "unicorn/prefer-regexp-exec": [
+    2
+  ],
   "unicorn/prefer-regexp-test": [
     2
   ],
@@ -1928,6 +2051,9 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "unicorn/prefer-set-size": [
     2
   ],
+  "unicorn/prefer-short-escape-sequences": [
+    2
+  ],
   "unicorn/prefer-simple-condition-first": [
     2
   ],
@@ -1935,7 +2061,10 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
     2
   ],
   "unicorn/prefer-simplified-conditions": [
-    2
+    2,
+    {
+      "negatedConditions": "simplify"
+    }
   ],
   "unicorn/prefer-single-array-predicate": [
     2
@@ -1953,12 +2082,18 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
     2
   ],
   "unicorn/prefer-smaller-scope": [
-    2
+    2,
+    {
+      "checkTypeAliases": true
+    }
   ],
   "unicorn/prefer-split-limit": [
     2
   ],
   "unicorn/prefer-spread": [
+    2
+  ],
+  "unicorn/prefer-string-coercion": [
     2
   ],
   "unicorn/prefer-string-match-all": [
@@ -2001,9 +2136,17 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
       "emptyDefaultCase": "no-default-comment"
     }
   ],
+  "unicorn/prefer-temporal-conversion": [
+    2
+  ],
   "unicorn/prefer-ternary": [
     2,
-    "always"
+    "always",
+    {
+      "checkVaryingBase": false,
+      "checkComputedMemberAccess": false,
+      "checkNestedTernaries": false
+    }
   ],
   "unicorn/prefer-then-catch": [
     2
@@ -2067,6 +2210,12 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
     2
   ],
   "unicorn/require-proxy-trap-boolean-return": [
+    2
+  ],
+  "unicorn/require-spread-parentheses": [
+    2
+  ],
+  "unicorn/require-text-decoder-streaming": [
     2
   ],
   "unicorn/single-line-block-comment-style": [

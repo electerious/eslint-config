@@ -4,6 +4,30 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- Linting to prefer `Promise.resolve()` and `Promise.reject()` over trivial Promise constructors (`unicorn/prefer-promise-static-methods`)
+- Linting to prefer options objects over optional positional parameters (`unicorn/prefer-options-parameter`)
+- Linting to combine consecutive guards with identical exits (`unicorn/prefer-combined-guards`)
+- Linting for unnecessary parameters, unused iterator helpers, unsafe JSON serialization, and unnecessary Set construction
+- Linting for invalid DOM, URL, Intl, Temporal, Response, and property descriptor operations
+- Linting for consistent escape sequences, whitespace, and character references
+- Additional rules from `eslint-plugin-unicorn` (37 newly enabled rules in total)
+
+### Changed
+
+- Expanded `unicorn/prefer-ternary` to flag more conditional return statements
+- Expanded `unicorn/no-immediate-mutation` to check collections
+- Replaced `unicorn/no-unused-array-method-return` with `unicorn/no-unused-builtin-method-return` to check additional built-in methods
+- Disabled `unicorn/no-asterisk-prefix-in-documentation-comments` to preserve existing JSDoc formatting
+- Updated ESLint to 10.17.0, `eslint-node-test` to 1.0.1, `eslint-plugin-import-x` to 4.20.4, `eslint-plugin-jsdoc` to 65.8.8, `eslint-plugin-unicorn` to 81.0.2, and Prettier to 3.10.3
+
+### Removed
+
+- Automatic enforcement of `unicorn/no-async-promise-finally` following its removal from the recommended Unicorn configuration
+
 ## [6.0.1] - 2026-12-01
 
 ### Changed

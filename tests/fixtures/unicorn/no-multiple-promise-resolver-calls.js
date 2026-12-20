@@ -1,5 +1,7 @@
-export const resolve = (value) => {
+export const resolve = (value) => Promise.resolve(value)
+
+export const resolveLater = (value) => {
   return new Promise((resolve) => {
-    resolve(value)
+    setTimeout(() => resolve(value), 10)
   })
 }

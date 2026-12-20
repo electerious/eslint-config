@@ -1,6 +1,1 @@
-export const label = (value) => {
-  if (value) {
-    return 'present'
-  }
-  return 'missing'
-}
+export const label = (value) => (value ? 'present' : 'missing')

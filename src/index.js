@@ -249,6 +249,7 @@ export default defineConfig([
       'unicorn/max-nested-calls': 0,
       'unicorn/no-array-callback-reference': 0,
       'unicorn/no-array-reduce': 0,
+      'unicorn/no-asterisk-prefix-in-documentation-comments': 0,
       'unicorn/no-declarations-before-early-exit': 0,
       'unicorn/no-null': 0,
       'unicorn/no-process-exit': 0,
