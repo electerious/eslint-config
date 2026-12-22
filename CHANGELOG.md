@@ -23,6 +23,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Replaced `unicorn/no-unused-array-method-return` with `unicorn/no-unused-builtin-method-return` to check additional built-in methods
 - Disabled `unicorn/no-asterisk-prefix-in-documentation-comments` to preserve existing JSDoc formatting
 - Updated ESLint to 10.17.0, `eslint-node-test` to 1.0.1, `eslint-plugin-import-x` to 4.20.4, `eslint-plugin-jsdoc` to 65.8.8, `eslint-plugin-unicorn` to 81.0.2, and Prettier to 3.10.3
+- Standardized Node test discovery to include test files while excluding rule fixtures
 
 ### Removed
 
