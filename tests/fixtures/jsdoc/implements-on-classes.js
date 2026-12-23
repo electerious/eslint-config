@@ -1,5 +1,5 @@
 /**
-@interface
+ * @interface
  */
 export class Shape {
   area() {
@@ -8,7 +8,7 @@ export class Shape {
 }
 
 /**
-@implements {Shape}
+ * @implements {Shape}
  */
 export class Square {
   area() {
