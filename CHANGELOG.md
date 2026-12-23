@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- Restored React and JSX linting with `@eslint-react/eslint-plugin` 5.30.10 and `eslint-plugin-react-hooks` 7.1.1, including browser globals and React Compiler diagnostics
 - Linting to prefer `Promise.resolve()` and `Promise.reject()` over trivial Promise constructors (`unicorn/prefer-promise-static-methods`)
 - Linting to prefer options objects over optional positional parameters (`unicorn/prefer-options-parameter`)
 - Linting to combine consecutive guards with identical exits (`unicorn/prefer-combined-guards`)

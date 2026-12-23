@@ -25,21 +25,24 @@
     "eslint": "eslint --max-warnings 0 \"**/*.js\"",
     "format": "npm run eslint -- --fix && npm run prettier -- --write",
     "lint": "npm run eslint && npm run prettier -- --check",
-    "prettier": "prettier --ignore-path .gitignore \"**/*.{js,json,md,yml}\"",
+    "prettier": "prettier --ignore-path .gitignore \"**/*.{js,jsx,json,md,yml}\"",
     "test": "npm run lint && node --test \"**/*.test.js\""
   },
   "dependencies": {
+    "@eslint-react/eslint-plugin": "^5.30.10",
     "@eslint/js": "^10.0.1",
     "eslint": "^10.17.0",
     "eslint-node-test": "^1.0.1",
     "eslint-plugin-import-x": "^4.20.4",
     "eslint-plugin-jsdoc": "^65.8.8",
+    "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-unicorn": "^81.0.2",
     "globals": "^17.15.0"
   },
   "devDependencies": {
     "@electerious/prettier-config": "^5.0.0",
-    "prettier": "^3.10.3"
+    "prettier": "^3.10.3",
+    "react": "^19.3.1"
   },
   "peerDependencies": {
     "eslint": "^10.17.0"
