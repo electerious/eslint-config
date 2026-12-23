@@ -78,9 +78,6 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
   "import-x/first": [
     2
   ],
-  "import-x/imports-first": [
-    2
-  ],
   "import-x/named": [
     2
   ],
@@ -500,9 +497,6 @@ exports[`active ESLint rules and options match the snapshot 1`] = `
       "property": "notDeepStrictEqual",
       "message": "Use 'assert.notDeepEqual' instead as this method shorter and an alias to the strict method when using the strict assert module as enforced by another rule."
     }
-  ],
-  "no-return-await": [
-    2
   ],
   "no-script-url": [
     2

@@ -28,6 +28,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Removed
 
 - Automatic enforcement of `unicorn/no-async-promise-finally` following its removal from the recommended Unicorn configuration
+- Enforcement of the deprecated `no-return-await` and `import-x/imports-first` rules
 
 ## [6.0.1] - 2026-12-01
 
