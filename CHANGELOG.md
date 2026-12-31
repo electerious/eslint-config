@@ -4,17 +4,19 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
 ## [7.0.1] - 2026-12-28
 
 ### Changed
 
-- Updated `@electerious/prettier-config` to 6.0.0
+- Updated `@electerious/prettier-config`
 
 ## [7.0.0] - 2026-12-23
 
 ### Added
 
-- Restored React and JSX linting with `@eslint-react/eslint-plugin` 5.30.10 and `eslint-plugin-react-hooks` 7.1.1, including browser globals and React Compiler diagnostics
+- Restored React and JSX linting with `@eslint-react/eslint-plugin` and `eslint-plugin-react-hooks`, including browser globals and React Compiler diagnostics
 - Linting to prefer `Promise.resolve()` and `Promise.reject()` over trivial Promise constructors (`unicorn/prefer-promise-static-methods`)
 - Linting to prefer options objects over optional positional parameters (`unicorn/prefer-options-parameter`)
 - Linting to combine consecutive guards with identical exits (`unicorn/prefer-combined-guards`)
@@ -29,7 +31,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Expanded `unicorn/no-immediate-mutation` to check collections
 - Replaced `unicorn/no-unused-array-method-return` with `unicorn/no-unused-builtin-method-return` to check additional built-in methods
 - Disabled `unicorn/no-asterisk-prefix-in-documentation-comments` to preserve existing JSDoc formatting
-- Updated ESLint to 10.17.0, `eslint-node-test` to 1.0.1, `eslint-plugin-import-x` to 4.20.4, `eslint-plugin-jsdoc` to 65.8.8, `eslint-plugin-unicorn` to 81.0.2, and Prettier to 3.10.3
+- Updated `eslint`, `eslint-node-test`, `eslint-plugin-import-x`, `eslint-plugin-jsdoc`, `eslint-plugin-unicorn`, and `prettier`
 - Standardized Node test discovery to include test files while excluding rule fixtures
 
 ### Removed
@@ -131,8 +133,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
-- Updated dependencies and plugins
 - Require Node.js 22
+- Updated dependencies and plugins
 
 ## [4.1.0] - 2023-10-28
 
